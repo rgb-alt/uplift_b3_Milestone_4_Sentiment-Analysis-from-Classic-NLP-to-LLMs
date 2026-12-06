@@ -1,7 +1,5 @@
 # Sentiment Project: IMDb Reviews from Classic NLP to an LLM
 
-Written for: developers and reviewers opening this repo for the first time.
-
 ## Overview
 
 This project compares three approaches to binary sentiment classification of IMDb movie reviews:
