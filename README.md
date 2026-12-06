@@ -84,12 +84,25 @@ The dataset is balanced and suitable for supervised sentiment classification.
 
 ```text
 uplift_b3_Milestone_4/
-│
-├── IMDB_Dataset.csv
-├── 01_classic_vader_naive_bayes.ipynb
-├── 02_claude_nlp.ipynb
-├── Sentiment_Analysis_IMDB_Dataset_with_claude.csv
 ├── README.md
+├── requirements.txt
+├── prompts.md
+│
+├── data/
+│   └── Sentiment_Analysis_IMDB_Dataset.csv
+│
+├── notebooks/
+│   ├── 01_data.ipynb
+│   ├── 02_vader.ipynb
+│   ├── 03_classic_ml.ipynb
+│   ├── 04_llm.ipynb
+│   └── 05_compare.ipynb
+│
+├── results/
+│   ├── metrics.csv
+│   ├── charts/
+│   └── llm_cache.jsonl
+│
 └── .env
 ```
 
